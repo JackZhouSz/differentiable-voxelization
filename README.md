@@ -34,6 +34,9 @@ This repository contains the official implementation of the paper "Differentiabl
 The algorithms are implement in C++, targeting the CPU (a CUDA GPU implementation is work in progress). The `dvx` package exposes these algorithms to Python, where they are readily usable with PyTorch.
 <!-- , NumPy, and [Dr.Jit](https://github.com/mitsuba-renderer/drjit). -->
 
+<a href="http://www.replicabilitystamp.org#https-github-com-mworchel-differentiable-voxelization"><img src="https://www.replicabilitystamp.org/logo/Reproducibility-tiny.png" align="absmiddle"></a>
+This work is replicable.
+
 ## Getting Started
 
 The easiest way to install the Python package is via `pip`
